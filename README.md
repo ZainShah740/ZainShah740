@@ -26,6 +26,8 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-f7931e?style=for-the-badge&logo=scikit-learn)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-yellow?style=for-the-badge&logo=matplotlib)
 ![Seaborn](https://img.shields.io/badge/Seaborn-cyan?style=for-the-badge&logo=seaborn)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-blue?style=for-the-badge&logo=keras)
 
 ### Development & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
@@ -33,11 +35,6 @@
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-orange?style=for-the-badge&logo=jupyter)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
-
-### Currently Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-blue?style=for-the-badge&logo=keras)
-![Transformers](https://img.shields.io/badge/Transformers-yellow?style=for-the-badge&logo=huggingface)
 
 ---
 
